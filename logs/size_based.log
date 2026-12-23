@@ -1,0 +1,1102 @@
+2026-12-23 18:48:44,471 - MyApplication - INFO - main.py:35 - Logging test started
+2026-12-23 18:48:44,471 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 0
+2026-12-23 18:48:44,472 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:44,472 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:44,472 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:44,472 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:44,476 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:45,477 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 1
+2026-12-23 18:48:45,477 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:45,477 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:45,477 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:45,478 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:45,478 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:46,479 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 2
+2026-12-23 18:48:46,479 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:46,479 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:46,479 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:46,479 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:46,480 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:47,481 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 3
+2026-12-23 18:48:47,481 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:47,481 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:47,481 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:47,481 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:47,482 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:48,483 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 4
+2026-12-23 18:48:48,484 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:48,484 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:48,484 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:48,484 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:48,485 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:49,486 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 5
+2026-12-23 18:48:49,486 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:49,486 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:49,486 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:49,486 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:49,487 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:50,488 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 6
+2026-12-23 18:48:50,488 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:50,488 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:50,488 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:50,489 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:50,490 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:51,490 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 7
+2026-12-23 18:48:51,491 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:51,491 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:51,491 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:51,491 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:51,492 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:52,493 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 8
+2026-12-23 18:48:52,493 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:52,493 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:52,493 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:52,493 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:52,494 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:53,495 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 9
+2026-12-23 18:48:53,495 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:53,495 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:53,496 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:53,496 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:53,498 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:54,498 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 10
+2026-12-23 18:48:54,499 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:54,499 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:54,499 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:54,499 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:54,500 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:55,501 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 11
+2026-12-23 18:48:55,501 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:55,502 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:55,502 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:55,502 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:55,503 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:56,504 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 12
+2026-12-23 18:48:56,505 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:56,505 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:56,505 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:56,505 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:56,506 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:57,507 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 13
+2026-12-23 18:48:57,507 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:57,507 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:57,507 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:57,507 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:57,508 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:58,509 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 14
+2026-12-23 18:48:58,510 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:58,510 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:58,510 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:58,511 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:58,513 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:48:59,514 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 15
+2026-12-23 18:48:59,515 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:48:59,515 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:48:59,515 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:48:59,515 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:48:59,516 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:00,517 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 16
+2026-12-23 18:49:00,518 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:00,518 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:00,518 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:00,518 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:00,519 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:01,520 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 17
+2026-12-23 18:49:01,520 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:01,521 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:01,521 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:01,521 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:01,522 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:02,522 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 18
+2026-12-23 18:49:02,523 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:02,523 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:02,523 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:02,525 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:02,526 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:03,527 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 19
+2026-12-23 18:49:03,527 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:03,527 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:03,528 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:03,528 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:03,531 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:04,532 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 20
+2026-12-23 18:49:04,533 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:04,533 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:04,533 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:04,533 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:04,533 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:05,534 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 21
+2026-12-23 18:49:05,536 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:05,536 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:05,536 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:05,536 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:05,539 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:06,540 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 22
+2026-12-23 18:49:06,540 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:06,540 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:06,540 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:06,542 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:06,542 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:07,543 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 23
+2026-12-23 18:49:07,544 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:07,544 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:07,544 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:07,544 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:07,545 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:08,546 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 24
+2026-12-23 18:49:08,547 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:08,547 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:08,547 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:08,547 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:08,548 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:09,548 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 25
+2026-12-23 18:49:09,549 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:09,549 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:09,549 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:09,549 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:09,550 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:10,550 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 26
+2026-12-23 18:49:10,550 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:10,550 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:10,550 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:10,550 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:10,551 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:11,552 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 27
+2026-12-23 18:49:11,552 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:11,553 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:11,553 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:11,553 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:11,554 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:12,555 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 28
+2026-12-23 18:49:12,555 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:12,556 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:12,556 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:12,556 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:12,557 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:13,558 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 29
+2026-12-23 18:49:13,558 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:13,558 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:13,558 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:13,559 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:13,560 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:14,561 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 30
+2026-12-23 18:49:14,562 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:14,562 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:14,562 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:14,562 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:14,563 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:15,563 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 31
+2026-12-23 18:49:15,564 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:15,565 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:15,565 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:15,565 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:15,566 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:16,567 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 32
+2026-12-23 18:49:16,568 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:16,568 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:16,568 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:16,568 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:16,569 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:17,569 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 33
+2026-12-23 18:49:17,570 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:17,571 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:17,571 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:17,571 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:17,574 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:18,575 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 34
+2026-12-23 18:49:18,575 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:18,575 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:18,575 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:18,575 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:18,576 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:19,576 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 35
+2026-12-23 18:49:19,579 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:19,579 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:19,579 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:19,579 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:19,580 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:20,580 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 36
+2026-12-23 18:49:20,581 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:20,581 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:20,581 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:20,581 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:20,582 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:21,583 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 37
+2026-12-23 18:49:21,584 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:21,584 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:21,584 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:21,584 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:21,585 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:22,586 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 38
+2026-12-23 18:49:22,586 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:22,586 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:22,586 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:22,587 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:22,588 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:23,588 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 39
+2026-12-23 18:49:23,588 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:23,588 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:23,588 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:23,589 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:23,592 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:24,593 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 40
+2026-12-23 18:49:24,593 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:24,594 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:24,594 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:24,594 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:24,595 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:25,595 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 41
+2026-12-23 18:49:25,596 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:25,596 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:25,596 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:25,596 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:25,596 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:26,597 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 42
+2026-12-23 18:49:26,598 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:26,598 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:26,598 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:26,598 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:26,603 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:27,603 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 43
+2026-12-23 18:49:27,604 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:27,604 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:27,604 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:27,604 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:27,606 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:28,607 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 44
+2026-12-23 18:49:28,607 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:28,607 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:28,607 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:28,607 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:28,608 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:29,609 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 45
+2026-12-23 18:49:29,609 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:29,609 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:29,609 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:29,609 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:29,611 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:30,612 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 46
+2026-12-23 18:49:30,613 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:30,613 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:30,613 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:30,613 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:30,614 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:31,616 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 47
+2026-12-23 18:49:31,617 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:31,617 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:31,618 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:31,618 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:31,619 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:32,621 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 48
+2026-12-23 18:49:32,621 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:32,621 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:32,621 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:32,621 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:32,622 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:33,622 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 49
+2026-12-23 18:49:33,623 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:33,623 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:33,623 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:33,623 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:33,624 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:34,624 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 50
+2026-12-23 18:49:34,624 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:34,624 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:34,624 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:34,625 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:34,625 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:35,626 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 51
+2026-12-23 18:49:35,627 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:35,627 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:35,627 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:35,627 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:35,628 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:36,629 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 52
+2026-12-23 18:49:36,629 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:36,629 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:36,629 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:36,629 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:36,630 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:37,631 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 53
+2026-12-23 18:49:37,631 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:37,631 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:37,632 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:37,632 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:37,633 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:38,634 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 54
+2026-12-23 18:49:38,635 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:38,635 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:38,635 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:38,635 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:38,636 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:39,639 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 55
+2026-12-23 18:49:39,639 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:39,639 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:39,639 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:39,639 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:39,640 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:40,641 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 56
+2026-12-23 18:49:40,642 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:40,642 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:40,642 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:40,642 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:40,643 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:41,644 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 57
+2026-12-23 18:49:41,644 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:41,645 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:41,645 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:41,645 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:41,647 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:42,648 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 58
+2026-12-23 18:49:42,649 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:42,649 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:42,649 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:42,649 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:42,650 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:43,651 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 59
+2026-12-23 18:49:43,652 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:43,652 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:43,652 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:43,652 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:43,653 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:44,654 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 60
+2026-12-23 18:49:44,654 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:44,655 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:44,655 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:44,655 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:44,656 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:45,656 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 61
+2026-12-23 18:49:45,656 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:45,656 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:45,657 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:45,657 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:45,657 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:46,658 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 62
+2026-12-23 18:49:46,658 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:46,659 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:46,659 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:46,659 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:46,660 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:47,661 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 63
+2026-12-23 18:49:47,662 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:47,662 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:47,662 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:47,662 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:47,663 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:48,664 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 64
+2026-12-23 18:49:48,665 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:48,665 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:48,665 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:48,665 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:48,665 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:49,666 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 65
+2026-12-23 18:49:49,667 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:49,667 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:49,667 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:49,667 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:49,668 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:50,668 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 66
+2026-12-23 18:49:50,669 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:50,669 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:50,669 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:50,669 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:50,670 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:51,671 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 67
+2026-12-23 18:49:51,671 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:51,671 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:51,671 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:51,672 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:51,673 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:52,674 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 68
+2026-12-23 18:49:52,674 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:52,675 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:52,675 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:52,675 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:52,677 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:53,678 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 69
+2026-12-23 18:49:53,679 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:53,680 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:53,680 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:53,680 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:53,681 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:54,681 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 70
+2026-12-23 18:49:54,682 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:54,682 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:54,683 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:54,683 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:54,684 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:55,685 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 71
+2026-12-23 18:49:55,685 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:55,685 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:55,685 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:55,685 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:55,686 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:56,687 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 72
+2026-12-23 18:49:56,687 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:56,687 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:56,688 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:56,688 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:56,688 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:57,688 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 73
+2026-12-23 18:49:57,689 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:57,689 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:57,689 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:57,689 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:57,689 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:58,690 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 74
+2026-12-23 18:49:58,692 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:58,692 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:58,692 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:58,692 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:58,692 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:49:59,693 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 75
+2026-12-23 18:49:59,693 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:49:59,693 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:49:59,693 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:49:59,694 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:49:59,694 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:00,694 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 76
+2026-12-23 18:50:00,695 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:00,695 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:00,695 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:00,695 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:00,696 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:01,696 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 77
+2026-12-23 18:50:01,697 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:01,697 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:01,697 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:01,698 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:01,699 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:02,700 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 78
+2026-12-23 18:50:02,700 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:02,700 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:02,700 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:02,700 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:02,701 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:03,701 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 79
+2026-12-23 18:50:03,702 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:03,702 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:03,702 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:03,702 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:03,703 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:04,703 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 80
+2026-12-23 18:50:04,704 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:04,704 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:04,704 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:04,704 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:04,705 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:05,707 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 81
+2026-12-23 18:50:05,707 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:05,707 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:05,707 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:05,707 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:05,708 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:06,708 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 82
+2026-12-23 18:50:06,709 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:06,709 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:06,709 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:06,709 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:06,710 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:07,711 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 83
+2026-12-23 18:50:07,712 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:07,712 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:07,712 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:07,712 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:07,713 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:08,714 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 84
+2026-12-23 18:50:08,714 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:08,714 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:08,714 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:08,714 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:08,715 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:09,716 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 85
+2026-12-23 18:50:09,717 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:09,717 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:09,717 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:09,717 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:09,718 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:10,718 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 86
+2026-12-23 18:50:10,719 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:10,720 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:10,720 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:10,720 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:10,722 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:11,723 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 87
+2026-12-23 18:50:11,724 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:11,724 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:11,724 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:11,725 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:11,726 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:12,727 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 88
+2026-12-23 18:50:12,727 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:12,727 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:12,728 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:12,728 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:12,729 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:13,730 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 89
+2026-12-23 18:50:13,732 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:13,739 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:13,740 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:13,748 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:13,754 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:14,755 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 90
+2026-12-23 18:50:14,756 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:14,756 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:14,757 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:14,757 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:14,758 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:15,768 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 91
+2026-12-23 18:50:15,768 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:15,769 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:15,769 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:15,769 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:15,896 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:16,897 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 92
+2026-12-23 18:50:16,897 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:16,897 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:16,898 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:16,898 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:16,899 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:17,900 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 93
+2026-12-23 18:50:17,901 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:17,901 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:17,901 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:17,901 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:17,902 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:18,903 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 94
+2026-12-23 18:50:18,903 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:18,904 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:18,904 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:18,904 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:18,906 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:19,907 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 95
+2026-12-23 18:50:19,907 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:19,907 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:19,908 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:19,908 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:19,909 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:20,910 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 96
+2026-12-23 18:50:20,911 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:20,911 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:20,911 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:20,911 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:20,912 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:21,913 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 97
+2026-12-23 18:50:21,913 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:21,914 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:21,914 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:21,914 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:21,916 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:22,917 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 98
+2026-12-23 18:50:22,918 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:22,918 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:22,918 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:22,918 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:22,919 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:23,921 - MyApplication - INFO - main.py:39 - Testing log rotation - Record number 99
+2026-12-23 18:50:23,921 - MyApplication - DEBUG - main.py:16 - Debugging information
+2026-12-23 18:50:23,922 - MyApplication - INFO - main.py:18 - Application started
+2026-12-23 18:50:23,922 - MyApplication - WARNING - main.py:20 - This is a warning message
+2026-12-23 18:50:23,922 - MyApplication - ERROR - main.py:28 - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 23, in perform_calculation
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:50:23,922 - MyApplication - INFO - main.py:30 - Application finished
+2026-12-23 18:50:24,924 - MyApplication - INFO - main.py:47 - Logging test completed

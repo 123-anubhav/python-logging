@@ -1,0 +1,13 @@
+2026-12-23 18:40:26,421 - __main__ - DEBUG - Debugging information
+2026-12-23 18:40:26,422 - __main__ - INFO - Information message
+2026-12-23 18:40:26,422 - __main__ - WARNING - Warning information
+2026-12-23 18:40:26,422 - __main__ - ERROR - Error information
+2026-12-23 18:40:26,422 - __main__ - CRITICAL - Critical information
+2026-12-23 18:40:26,422 - __main__ - INFO - Application started
+2026-12-23 18:40:26,422 - __main__ - ERROR - Division by zero error occurred
+Traceback (most recent call last):
+  File "D:\workspace\logging in python\main.py", line 18, in <module>
+    c = a / b
+        ~~^~~
+ZeroDivisionError: division by zero
+2026-12-23 18:40:26,423 - __main__ - INFO - Application finished
